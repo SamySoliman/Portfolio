@@ -163,7 +163,8 @@ section{ position:relative; z-index:1; padding:120px 0; }
 .eyebrow{ font-size:0.78rem; color:var(--cyan); font-weight:600; margin-bottom:10px; }
 .sec-title{ font-size:clamp(1.9rem,3.6vw,2.7rem); font-weight:700; margin-bottom:14px; }
 .sec-desc{ color:var(--text-dim); max-width:560px; line-height:1.7; font-size:0.98rem; }
-.sec-head{ margin-bottom:60px; }
+.sec-head{ margin-bottom:60px; text-align:center; display:flex; flex-direction:column; align-items:center; }
+.sec-head .sec-desc{ margin-left:auto; margin-right:auto; }
 
 /* reveal */
 .reveal{ opacity:0; transition:opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
@@ -243,6 +244,11 @@ section{ position:relative; z-index:1; padding:120px 0; }
   font-family:'Syne',sans-serif; font-weight:700; font-size:1.5rem;
   background:linear-gradient(135deg, var(--indigo), var(--pink));
   box-shadow:0 0 0 4px rgba(255,255,255,0.06);
+  overflow:hidden;
+}
+.avatar-initials img{
+  width:100%; height:100%; object-fit:cover; object-position:center 20%;
+  border-radius:50%; display:block;
 }
 .float-card h4{ font-size:1.05rem; margin-bottom:4px; }
 .float-card p{ font-size:0.82rem; color:var(--text-dim); margin-bottom:20px; }
@@ -487,7 +493,7 @@ footer span{ color:var(--pink); }
       <div class="ring"></div>
       <div class="ring r2"></div>
       <div class="float-card">
-        <div class="avatar-initials">SH</div>
+        <div class="avatar-initials"><img src="images/profile.jpg" alt="Sami Soliman Hassan"></div>
         <h4>Sami Soliman</h4>
         <p>Software QA/QC Engineer</p>
         <div class="card-stats">
@@ -605,9 +611,9 @@ footer span{ color:var(--pink); }
         <div class="contact-icon">📍</div>
         <div><h4>Location</h4><p>Cairo, Egypt</p></div>
       </div>
-      <a href="https://www.linkedin.com/in/sami-soliman" target="_blank" rel="noopener noreferrer" class="contact-card reveal left">
+      <a href="https://www.linkedin.com/in/sami-soliman-qa" target="_blank" rel="noopener noreferrer" class="contact-card reveal left">
         <div class="contact-icon">💼</div>
-        <div><h4>LinkedIn</h4><p>linkedin.com/in/sami-soliman</p></div>
+        <div><h4>LinkedIn</h4><p>linkedin.com/in/sami-soliman-qa</p></div>
       </a>
     </div>
 
